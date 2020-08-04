@@ -1,0 +1,1 @@
+Poor man's documentation for SQL Server
